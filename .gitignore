@@ -1,0 +1,8 @@
+.private/
+*.private.yaml
+*.private.yml
+clash-party-*.yaml
+node-info*.txt
+.env
+*.key
+*.pem
